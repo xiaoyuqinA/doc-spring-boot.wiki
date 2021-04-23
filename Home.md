@@ -1,5 +1,3 @@
-### 合法性
-
 ### [文档概述](http://www.baidu.com)
 
 ### [开始](http://www.baidu.com)
