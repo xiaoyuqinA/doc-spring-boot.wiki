@@ -8,7 +8,7 @@ Spring Boot 参考文档可通过以下方式获得:
 
 * [https://docs.spring.io/spring-boot/docs/2.4.5/reference/html/ 多页HTML]
 * [https://docs.spring.io/spring-boot/docs/2.4.5/reference/htmlsingle/ 单页HTML]
-* [[[PDF](https://docs.spring.io/spring-boot/docs/2.4.5/reference/pdf/spring-boot-reference.pdf)|PDF]]
+* [https://docs.spring.io/spring-boot/docs/2.4.5/reference/pdf/spring-boot-reference.pdf PDF]
 
 最新的副本位于[https://docs.spring.io/spring-boot/docs/current/reference/ docs.spring.io/spring-boot/docs/current/reference/]
 
