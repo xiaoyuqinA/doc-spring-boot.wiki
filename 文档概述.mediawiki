@@ -1,20 +1,78 @@
 __TOC__
 
-
+本节提供简要的Spring Boot 参考文档，作为其余文档的引导地图。
 
 === 关于本文档 ===
 
+Spring Boot 参考文档可通过以下方式获得:
+
+* [https://docs.spring.io/spring-boot/docs/2.4.5/reference/html/ 多页HTML]
+* [https://docs.spring.io/spring-boot/docs/2.4.5/reference/htmlsingle/ 单页HTML]
+* [[[PDF](https://docs.spring.io/spring-boot/docs/2.4.5/reference/pdf/spring-boot-reference.pdf)|PDF]]
+
+最新的副本位于[https://docs.spring.io/spring-boot/docs/current/reference/ docs.spring.io/spring-boot/docs/current/reference/]
+
+本文档的副本可供你和他人使用，前提是您不对此类副本收取任何费用，且每一份副本都包含此版权声明，无论是电子版或印刷版。
+
 === 获得帮助 ===
+
+如果您在使用Spring Boot时遇到问题，我们将为您提供帮助。
+
+* 尝试查阅[https://docs.spring.io/spring-boot/docs/current/reference/html/howto.html#howto 使用]文档，文档提供了许多通用问题的解决方案。
+* 学习基础的Spring,Spring Boot 构建在许多其他项目上。 [https://spring.io/ spring.io] 里有丰富文档。如果你想从Spring开始，尝试[https://spring.io/guides guides].
+* 提问，我们会监控 [https://stackoverflow.com/ stackoverflow.com]上被标记为[https://stackoverflow.com/tags/spring-boot <code>spring-boot</code>]的问题。
+* 在[https://github.com/spring-projects/spring-boot/issues github.com/spring-projects/spring-boot/issues]上提bug
 
 === 从旧版本升级 ===
 
+项目[https://github.com/spring-projects/spring-boot/wiki wiki]提供了从Spring Boot早期版本升级的指导。按照发行说明部分中的链接查找要升级到的版本。
+
 === 第一步 ===
+
+如果你想从Spring Boot或通用Spring开始，请从以下主题开始：
+
+* 基础：[https://docs.spring.io/spring-boot/docs/current/reference/html/getting-started.html#getting-started-introducing-spring-boot Overview] | [https://docs.spring.io/spring-boot/docs/current/reference/html/getting-started.html#getting-started-system-requirements Requirements] | [https://docs.spring.io/spring-boot/docs/current/reference/html/getting-started.html#getting-started-installing-spring-boot Installation]
+* 指导手册：[https://docs.spring.io/spring-boot/docs/current/reference/html/getting-started.html#getting-started-first-application Part 1] | [https://docs.spring.io/spring-boot/docs/current/reference/html/getting-started.html#getting-started-first-application-code Part 2]
+* 运行你的example:[https://docs.spring.io/spring-boot/docs/current/reference/html/getting-started.html#getting-started-first-application-run Part 1] | [https://docs.spring.io/spring-boot/docs/current/reference/html/getting-started.html#getting-started-first-application-executable-jar Part 2]
 
 === 使用Spring Boot ===
 
+你准备好使用Spring Boot了吗？我们为你准备了:
+
+* 构建系统: [https://docs.spring.io/spring-boot/docs/current/reference/html/using-spring-boot.html#using-boot-maven Maven] | [https://docs.spring.io/spring-boot/docs/current/reference/html/using-spring-boot.html#using-boot-gradle Gradle] | [https://docs.spring.io/spring-boot/docs/current/reference/html/using-spring-boot.html#using-boot-ant Ant] | [https://docs.spring.io/spring-boot/docs/current/reference/html/using-spring-boot.html#using-boot-starter Starters]
+* 最好的练习: [https://docs.spring.io/spring-boot/docs/current/reference/html/using-spring-boot.html#using-boot-structuring-your-code Code Structure] | [https://docs.spring.io/spring-boot/docs/current/reference/html/using-spring-boot.html#using-boot-configuration-classes @Configuration] | [https://docs.spring.io/spring-boot/docs/current/reference/html/using-spring-boot.html#using-boot-auto-configuration @EnableAutoConfiguration] | [https://docs.spring.io/spring-boot/docs/current/reference/html/using-spring-boot.html#using-boot-spring-beans-and-dependency-injection Beans and Dependency Injection]
+* 运行IDE： [https://docs.spring.io/spring-boot/docs/current/reference/html/using-spring-boot.html#using-boot-running-from-an-ide IDE] | [https://docs.spring.io/spring-boot/docs/current/reference/html/using-spring-boot.html#using-boot-running-as-a-packaged-application Packaged] | [https://docs.spring.io/spring-boot/docs/current/reference/html/using-spring-boot.html#using-boot-running-with-the-maven-plugin Maven] | [https://docs.spring.io/spring-boot/docs/current/reference/html/using-spring-boot.html#using-boot-running-with-the-gradle-plugin Gradle]
+* 打包项目： [https://docs.spring.io/spring-boot/docs/current/reference/html/using-spring-boot.html#using-boot-packaging-for-production Production jars]
+* Spring Boot CLI: [https://docs.spring.io/spring-boot/docs/current/reference/html/spring-boot-cli.html#cli Using the CLI]
+
 === 学习Spring Boot 特性 ===
+
+需要更多详细的Spring Boot 核心特性？ 我们为你准备了如下内容：
+
+<ul>
+<li><p>核心特性：[https://docs.spring.io/spring-boot/docs/current/reference/html/spring-boot-features.html#boot-features-spring-application SpringApplication] | [https://docs.spring.io/spring-boot/docs/current/reference/html/spring-boot-features.html#boot-features-external-config External Configuration] | [https://docs.spring.io/spring-boot/docs/current/reference/html/spring-boot-features.html#boot-features-profiles Profiles] | [https://docs.spring.io/spring-boot/docs/current/reference/html/spring-boot-features.html#boot-features-logging Logging]</p></li>
+<li><p>Web 应用： [https://docs.spring.io/spring-boot/docs/current/reference/html/spring-boot-features.html#boot-features-spring-mvc MVC] | [https://docs.spring.io/spring-boot/docs/current/reference/html/spring-boot-features.html#boot-features-embedded-container Embedded Containers]</p></li>
+<li><p>使用数据： [https://docs.spring.io/spring-boot/docs/current/reference/html/spring-boot-features.html#boot-features-sql SQL] | [https://docs.spring.io/spring-boot/docs/current/reference/html/spring-boot-features.html#boot-features-nosql NO-SQL]</p></li>
+<li><p>消息： [https://docs.spring.io/spring-boot/docs/current/reference/html/spring-boot-features.html#boot-features-messaging Overview] | [https://docs.spring.io/spring-boot/docs/current/reference/html/spring-boot-features.html#boot-features-jms JMS]</p></li>
+<li><p>测试： [https://docs.spring.io/spring-boot/docs/current/reference/html/spring-boot-features.html#boot-features-testing Overview] | [https://docs.spring.io/spring-boot/docs/current/reference/html/spring-boot-features.html#boot-features-testing-spring-boot-applications Boot Applications] | [https://docs.spring.io/spring-boot/docs/current/reference/html/spring-boot-features.html#boot-features-test-utilities Utils]</p></li>
+<li><p>扩展: [https://docs.spring.io/spring-boot/docs/current/reference/html/spring-boot-features.html#boot-features-developing-auto-configuration Auto-configuration] | [https://docs.spring.io/spring-boot/docs/current/reference/html/spring-boot-features.html#boot-features-condition-annotations @Conditions]</p>
+<p></p></li></ul>
 
 === 移步至生产 ===
 
+当你准备推送你的应用至生产时，我们为你准备了如下的建议：
+
+<ul>
+<li><p>管理终端：[https://docs.spring.io/spring-boot/docs/current/reference/html/production-ready-features.html#production-ready-endpoints Overview]</p></li>
+<li><p>链接配置： [https://docs.spring.io/spring-boot/docs/current/reference/html/production-ready-features.html#production-ready-monitoring HTTP] | [https://docs.spring.io/spring-boot/docs/current/reference/html/production-ready-features.html#production-ready-jmx JMX]</p></li>
+<li><p>监控： [https://docs.spring.io/spring-boot/docs/current/reference/html/production-ready-features.html#production-ready-metrics Metrics] | [https://docs.spring.io/spring-boot/docs/current/reference/html/production-ready-features.html#production-ready-auditing Auditing] | [https://docs.spring.io/spring-boot/docs/current/reference/html/production-ready-features.html#production-ready-http-tracing HTTP Tracing] | [https://docs.spring.io/spring-boot/docs/current/reference/html/production-ready-features.html#production-ready-process-monitoring Process]</p>
+<p></p></li></ul>
+
 === 高阶话题 ===
+
+最后，我们准备了如下高阶话题：
+
+* Spring Boot 应用部署： [https://docs.spring.io/spring-boot/docs/current/reference/html/deployment.html#cloud-deployment Cloud Deployment] | [https://docs.spring.io/spring-boot/docs/current/reference/html/deployment.html#deployment-service OS Service]
+* 构建工具插件: [https://docs.spring.io/spring-boot/docs/current/reference/html/build-tool-plugins.html#build-tool-plugins-maven-plugin Maven] | [https://docs.spring.io/spring-boot/docs/current/reference/html/build-tool-plugins.html#build-tool-plugins-gradle-plugin Gradle]
+* 附加: [https://docs.spring.io/spring-boot/docs/current/reference/html/appendix-application-properties.html#common-application-properties Application Properties] | [https://docs.spring.io/spring-boot/docs/current/reference/html/appendix-configuration-metadata.html#configuration-metadata Configuration Metadata] | [https://docs.spring.io/spring-boot/docs/current/reference/html/appendix-auto-configuration-classes.html#auto-configuration-classes Auto-configuration Classes] | [https://docs.spring.io/spring-boot/docs/current/reference/html/appendix-test-auto-configuration.html#test-auto-configuration Test Auto-configuration Annotations] | [https://docs.spring.io/spring-boot/docs/current/reference/html/appendix-executable-jar-format.html#executable-jar Executable Jars] | [https://docs.spring.io/spring-boot/docs/current/reference/html/appendix-dependency-versions.html#dependency-versions Dependency Versions]
 
