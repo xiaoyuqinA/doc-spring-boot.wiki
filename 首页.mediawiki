@@ -4,9 +4,9 @@ __TOC__
 
 
 
-=== [http://www.baidu.com 文档概述] ===
+=== 文档概述 ===
 
-=== [https://github.com/xiaoyuqinA/doc-spring-boot/wiki/%E6%96%87%E6%A1%A3%E6%A6%82%E8%BF%B0 开始] ===
+=== 开始 ===
 
 === 使用Spring Boot ===
 
